@@ -1,0 +1,21 @@
+
+*
+{
+    background-color: black;
+    box-sizing: border-box;
+}
+
+
+h1{
+   
+    font-size: 5rem;
+ margin: 145px 150px;
+ color: white;
+ width: fit-content;
+ font-weight:800 ;
+ text-shadow: -0px 0px 25px rgb(163, 186, 204),
+ 0px 0px 50px rgb(166, 237, 255),
+ 0px 0px 100px rgb(92, 166, 236),
+ 0px 0px 150px rgb(219, 235, 246);
+
+}
